@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" fill="#FBF1E6"/>
+  <ellipse cx="64" cy="110" rx="48" ry="6" fill="#3B2A1E" opacity=".1"/>
+  <rect x="16" y="34" width="46" height="70" rx="3" fill="#C8CED6"/>
+  <rect x="50" y="34" width="12" height="70" fill="#A9B2BD"/>
+  <ellipse cx="39" cy="34" rx="23" ry="5" fill="#DDE2E8"/>
+  <ellipse cx="39" cy="34" rx="18" ry="3.4" fill="#B3BBC5"/>
+  <rect x="16" y="46" width="46" height="46" fill="#3E8E4E"/>
+  <rect x="50" y="46" width="12" height="46" fill="#2F7140"/>
+  <ellipse cx="33" cy="69" rx="7" ry="13" fill="#F5C518"/>
+  <path d="M28 82 C24 74 24 64 30 58 C30 68 32 76 33 82 Z" fill="#7DB848"/>
+  <path d="M38 82 C42 74 42 64 36 58 C36 68 34 76 33 82 Z" fill="#6FA83C"/>
+  <path d="M51 86 C54 68.5 108 68.5 111 86 Z" fill="#E9B21C"/>
+  <circle cx="79.6" cy="83.5" r="2.6" fill="#F7CB3A"/>
+  <circle cx="74.6" cy="88.9" r="2.5" fill="#F2BE24"/>
+  <circle cx="97.8" cy="84" r="2.6" fill="#F2BE24"/>
+  <circle cx="72.3" cy="76.4" r="2.5" fill="#F7CB3A"/>
+  <circle cx="58" cy="84" r="2.4" fill="#FFD95A"/>
+  <circle cx="103.6" cy="86.1" r="2.6" fill="#F7CB3A"/>
+  <circle cx="58.9" cy="88.8" r="2.8" fill="#F7CB3A"/>
+  <circle cx="89.7" cy="88.5" r="2.5" fill="#F2BE24"/>
+  <circle cx="84.1" cy="88.6" r="2.7" fill="#F2BE24"/>
+  <circle cx="63.2" cy="86.1" r="2.4" fill="#FFD95A"/>
+  <circle cx="90.1" cy="80.5" r="2.6" fill="#F2BE24"/>
+  <circle cx="55.6" cy="84.6" r="2.8" fill="#F2BE24"/>
+  <circle cx="68.1" cy="88.1" r="2.7" fill="#FFD95A"/>
+  <circle cx="90.4" cy="74.8" r="2.3" fill="#FFD95A"/>
+  <circle cx="74" cy="82.2" r="2.7" fill="#F7CB3A"/>
+  <circle cx="55.5" cy="86.2" r="2.5" fill="#F2BE24"/>
+  <circle cx="55.4" cy="83.8" r="2.2" fill="#F7CB3A"/>
+  <circle cx="83.7" cy="75.8" r="2.6" fill="#F7CB3A"/>
+  <circle cx="77.4" cy="81" r="2.6" fill="#F2BE24"/>
+  <circle cx="65.3" cy="77.5" r="2.5" fill="#FFD95A"/>
+  <circle cx="67" cy="88.8" r="2.5" fill="#F2BE24"/>
+  <circle cx="73.7" cy="76" r="2.6" fill="#F2BE24"/>
+  <clipPath id="b"><path d="M50 86 C65.5 95 96.5 95 112 86 C112 103.2 98 109 81 109 C64 109 50 103.2 50 86 Z"/></clipPath>
+  <path d="M50 86 C65.5 95 96.5 95 112 86 C112 103.2 98 109 81 109 C64 109 50 103.2 50 86 Z" fill="#FFFFFF"/>
+  <rect x="92.8" y="84" width="31" height="27" fill="#E4E9F0" clip-path="url(#b)"/>
+  <path d="M58.7 96 C59.3 99.8 65.5 103 70.2 105" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+</svg>

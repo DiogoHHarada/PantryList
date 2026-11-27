@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" fill="#FBF1E6"/>
+  <ellipse cx="64" cy="110" rx="40" ry="6" fill="#3B2A1E" opacity=".1"/>
+  <!-- saco cheio e amarrado -->
+  <path d="M64 40 C40 42 28 62 30 84 C31 100 42 109 64 109 C86 109 97 100 98 84 C100 62 88 42 64 40 Z" fill="#2E3238"/>
+  <path d="M64 40 C80 44 92 60 92 82 C92 98 84 107 70 109 C86 109 97 100 98 84 C100 62 88 42 64 40 Z" fill="#1F2226"/>
+  <path d="M44 60 C40 68 39 78 41 88" fill="none" stroke="#4A5058" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58 46 L54 70 M72 47 L76 66" fill="none" stroke="#1A1C20" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- nó -->
+  <path d="M58 41 C54 34 54 28 60 26 L64 36 L68 26 C74 28 74 34 70 41 Z" fill="#3A3F46"/>
+  <path d="M52 22 C56 20 62 26 64 34 C58 32 52 28 52 22 Z" fill="#2E3238"/>
+  <path d="M76 22 C72 20 66 26 64 34 C70 32 76 28 76 22 Z" fill="#1F2226"/>
+  <rect x="59" y="35" width="10" height="7" rx="3" fill="#4A5058"/>
+</svg>

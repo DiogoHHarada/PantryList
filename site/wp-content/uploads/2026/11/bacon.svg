@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" fill="#FBF1E6"/>
+  <ellipse cx="64" cy="110" rx="44" ry="6" fill="#3B2A1E" opacity=".1"/>
+  <g transform="translate(0,36)"><path d="M22 0 q10 -6 21 0 t21 0 t21 0 t21 0 v17 q-10 6 -21 0 t-21 0 t-21 0 t-21 0 z" fill="#D45A52"/><path d="M22 11 q10 -6 21 0 t21 0 t21 0 t21 0 v6 q-10 6 -21 0 t-21 0 t-21 0 t-21 0 z" fill="#A9403C"/><path d="M22 6 q10 -6 21 0 t21 0 t21 0 t21 0" fill="none" stroke="#F6D8CB" stroke-width="4"/></g>
+  <g transform="translate(0,60)"><path d="M22 0 q10 -6 21 0 t21 0 t21 0 t21 0 v17 q-10 6 -21 0 t-21 0 t-21 0 t-21 0 z" fill="#D45A52"/><path d="M22 11 q10 -6 21 0 t21 0 t21 0 t21 0 v6 q-10 6 -21 0 t-21 0 t-21 0 t-21 0 z" fill="#A9403C"/><path d="M22 6 q10 -6 21 0 t21 0 t21 0 t21 0" fill="none" stroke="#F6D8CB" stroke-width="4"/></g>
+  <g transform="translate(0,84)"><path d="M22 0 q10 -6 21 0 t21 0 t21 0 t21 0 v17 q-10 6 -21 0 t-21 0 t-21 0 t-21 0 z" fill="#D45A52"/><path d="M22 11 q10 -6 21 0 t21 0 t21 0 t21 0 v6 q-10 6 -21 0 t-21 0 t-21 0 t-21 0 z" fill="#A9403C"/><path d="M22 6 q10 -6 21 0 t21 0 t21 0 t21 0" fill="none" stroke="#F6D8CB" stroke-width="4"/></g>
+</svg>

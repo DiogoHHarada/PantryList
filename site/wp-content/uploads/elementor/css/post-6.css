@@ -1,0 +1,72 @@
+.elementor-kit-6{--e-global-color-primary:#EAF0F8;--e-global-color-secondary:#C9D2E0;--e-global-color-text:#C9D2E0;--e-global-color-accent:#F07A14;--e-global-color-plfundo:#030E22;--e-global-color-plpainel:#061533;--e-global-color-plsuperficie:#0A1931;--e-global-color-plsuperficie2:#0F2140;--e-global-color-plborda:#1B2C4A;--e-global-color-plborda2:#2A3D60;--e-global-color-pltexto:#EAF0F8;--e-global-color-pltexto2:#C9D2E0;--e-global-color-plsuave:#93A0B6;--e-global-color-pllaranja:#F07A14;--e-global-color-plsobrelaranja:#030E22;--e-global-color-plvermelho:#FF5370;--e-global-color-plambar:#F5A524;--e-global-color-plverde:#4CC97A;--e-global-typography-primary-font-family:"Inter";--e-global-typography-primary-font-weight:700;--e-global-typography-secondary-font-family:"Inter";--e-global-typography-secondary-font-weight:600;--e-global-typography-text-font-family:"Inter";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Inter";--e-global-typography-accent-font-weight:600;--e-global-typography-pltitulo-font-family:"Inter";--e-global-typography-pltitulo-font-size:30px;--e-global-typography-pltitulo-font-weight:700;--e-global-typography-plsecao-font-family:"Inter";--e-global-typography-plsecao-font-size:18px;--e-global-typography-plsecao-font-weight:600;--e-global-typography-plpequeno-font-family:"Inter";--e-global-typography-plpequeno-font-size:13px;--e-global-typography-plpequeno-font-weight:500;background-color:#030E22;color:#C9D2E0;font-family:"Inter", Sans-serif;font-size:15px;}.elementor-kit-6 button,.elementor-kit-6 input[type="button"],.elementor-kit-6 input[type="submit"],.elementor-kit-6 .elementor-button{background-color:#F07A14;font-family:"Inter", Sans-serif;font-size:15px;font-weight:600;color:#030E22;border-radius:12px 12px 12px 12px;padding:12px 18px 12px 18px;}.elementor-kit-6 button:hover,.elementor-kit-6 button:focus,.elementor-kit-6 input[type="button"]:hover,.elementor-kit-6 input[type="button"]:focus,.elementor-kit-6 input[type="submit"]:hover,.elementor-kit-6 input[type="submit"]:focus,.elementor-kit-6 .elementor-button:hover,.elementor-kit-6 .elementor-button:focus{background-color:#FF8F33;color:#030E22;}.elementor-kit-6 e-page-transition{background-color:#FFBC7D;}.elementor-kit-6 a{color:#F07A14;}.elementor-kit-6 a:hover{color:#FF8F33;}.elementor-kit-6 h1{color:#EAF0F8;font-family:"Inter", Sans-serif;}.elementor-kit-6 h2{color:#EAF0F8;font-family:"Inter", Sans-serif;}.elementor-kit-6 h3{color:#EAF0F8;font-family:"Inter", Sans-serif;}.elementor-kit-6 h4{color:#EAF0F8;font-family:"Inter", Sans-serif;}.elementor-kit-6 h5{color:#EAF0F8;font-family:"Inter", Sans-serif;}.elementor-kit-6 h6{color:#EAF0F8;font-family:"Inter", Sans-serif;}.elementor-kit-6 label{color:#C9D2E0;}.elementor-kit-6 input:not([type="button"]):not([type="submit"]),.elementor-kit-6 textarea,.elementor-kit-6 .elementor-field-textual{color:#EAF0F8;background-color:#0F2140;border-style:solid;border-width:1px 1px 1px 1px;border-color:#1B2C4A;border-radius:12px 12px 12px 12px;padding:12px 14px 12px 14px;}.elementor-kit-6 input:focus:not([type="button"]):not([type="submit"]),.elementor-kit-6 textarea:focus,.elementor-kit-6 .elementor-field-textual:focus{border-style:solid;border-color:#F07A14;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){--kit-widget-spacing:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}.site-header .site-branding{flex-direction:column;align-items:stretch;}.site-header{padding-inline-end:0px;padding-inline-start:0px;}.site-footer .site-branding{flex-direction:column;align-items:stretch;}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}
+/* Start custom CSS *//* PantryList — só o que o painel do Elementor não faz.
+   Cores, fontes, tamanhos e espaçamentos ficam nas Cores/Fontes globais e na aba Estilo de cada widget. */
+
+/* Situação dos itens (texto das tags dinâmicas "Situação") */
+.pl-c-red { color: var(--e-global-color-plvermelho); }
+.pl-c-amber { color: var(--e-global-color-plambar); }
+.pl-c-green { color: var(--e-global-color-plverde); }
+.pl-c-muted { color: var(--e-global-color-plsuave); }
+
+/* Avisos (tag "Aviso da página") e partes que somem quando estão vazias */
+.pl-aviso { margin: 0 0 8px; padding: 12px 14px; border-radius: 12px; font-size: 14px; border: 1px solid; }
+.pl-aviso--ok { background: #0F2E22; border-color: var(--e-global-color-plverde); }
+.pl-aviso--erro { background: #3A1420; border-color: var(--e-global-color-plvermelho); }
+.pl-aviso-area:not(:has(.pl-aviso)),
+.pl-so-com-link:has(.elementor-button:not([href])),
+.pl-grupo-falta:not(:has(.e-loop-item)) { display: none; }
+
+/* Menus: link da página atual (classe pl-nav) e filtros da categoria (pl-filtros) */
+.pl-nav a.is-active { background: var(--e-global-color-plsuperficie2); border-radius: 10px; }
+.pl-nav a.is-active,
+.pl-nav a.is-active .elementor-icon-list-text,
+.pl-nav a.is-active .elementor-icon-list-icon i,
+.pl-nav a.is-active .elementor-icon-box-title,
+.pl-nav a.is-active .elementor-heading-title,
+.pl-nav .is-active .elementor-icon { color: var(--e-global-color-pllaranja) !important; }
+.pl-filtros a.is-active { background: var(--e-global-color-pllaranja) !important; color: var(--e-global-color-plsobrelaranja) !important; }
+
+/* Cartões clicáveis */
+a.e-con { transition: border-color .15s, background-color .15s; }
+a.e-con:hover { border-color: var(--e-global-color-plborda2) !important; }
+
+/* Lista de compras: item marcado como comprado */
+.pl-estado, .elementor-widget-text-editor:has(> .pl-estado), .elementor-widget-text-editor:has(.pl-estado:only-child) { display: none; }
+.pl-compra-marcar, .pl-compra-remover, .pl-compra-menos, .pl-compra-mais, .pl-sugestao-adicionar, .pl-lista-estoque, .pl-lista-esvaziar, .pl-lista-compartilhar, .pl-chat-sugestao, .pl-chat-nova, .pl-notificacoes { cursor: pointer; }
+.is-done .pl-compra-nome .elementor-heading-title { text-decoration: line-through; color: var(--e-global-color-plsuave); }
+.is-done .pl-compra-marcar .elementor-icon { background-color: var(--e-global-color-pllaranja) !important; color: var(--e-global-color-plsobrelaranja) !important; fill: var(--e-global-color-plsobrelaranja) !important; }
+.pl-lista[aria-busy="true"] { cursor: progress; }
+
+/* Força da senha (campo HTML do cadastro) */
+.pl-forca-senha { display: flex; gap: 6px; margin-bottom: 6px; }
+.pl-forca-senha > * { flex: 1; height: 4px; border-radius: 4px; background: var(--e-global-color-plborda); }
+.pl-forca-senha > .is-on { background: var(--e-global-color-pllaranja); }
+
+/* Assistente: mensagens criadas pelo JS */
+.pl-msg { max-width: 85%; padding: 12px 16px; border-radius: 16px; line-height: 1.55; font-size: 15px; }
+.pl-msg p + p, .pl-msg ul { margin-top: 8px; }
+.pl-msg ul { padding-left: 20px; }
+.pl-msg--usuario { align-self: flex-end; background: var(--e-global-color-pllaranja); color: var(--e-global-color-plsobrelaranja); border-bottom-right-radius: 4px; }
+.pl-msg--bot { align-self: flex-start; background: var(--e-global-color-plsuperficie); border: 1px solid var(--e-global-color-plborda); }
+.pl-receita { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; padding: 12px; border-radius: 12px; background: var(--e-global-color-plsuperficie2); }
+.pl-digitando span { animation: pl-digitando 1.2s infinite; opacity: .2; }
+.pl-digitando span:nth-child(2) { animation-delay: .2s; }
+.pl-digitando span:nth-child(3) { animation-delay: .4s; }
+@keyframes pl-digitando { 50% { opacity: 1; } }
+
+/* Caixa de diálogo (confirmações) */
+.pl-dialog { max-width: 420px; width: calc(100% - 32px); padding: 24px; border: 1px solid var(--e-global-color-plborda); border-radius: 16px; background: var(--e-global-color-plpainel); color: var(--e-global-color-pltexto); font-family: inherit; }
+.pl-dialog::backdrop { background: rgba(3, 14, 34, .7); }
+.pl-dialog__title { margin: 0 0 8px; font-size: 18px; color: var(--e-global-color-pltexto); }
+.pl-dialog__text { margin: 0 0 16px; color: var(--e-global-color-pltexto2); font-size: 14px; line-height: 1.5; }
+.pl-dialog__select, .pl-dialog__copy { width: 100%; margin-bottom: 16px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--e-global-color-plborda); background: var(--e-global-color-plsuperficie); color: inherit; font: inherit; }
+.pl-dialog__actions { display: flex; justify-content: flex-end; gap: 8px; }
+.pl-dialog__btn { padding: 10px 16px; border-radius: 10px; border: 1px solid var(--e-global-color-plborda); background: var(--e-global-color-plsuperficie); color: var(--e-global-color-pltexto); font: inherit; font-weight: 600; cursor: pointer; }
+.pl-dialog__btn--principal { background: var(--e-global-color-pllaranja); border-color: var(--e-global-color-pllaranja); color: var(--e-global-color-plsobrelaranja); }
+.pl-dialog__btn--perigo { background: var(--e-global-color-plvermelho); border-color: var(--e-global-color-plvermelho); color: #fff; }
+
+/* Preenchimento automático do navegador com as cores do layout */
+input:-webkit-autofill { -webkit-box-shadow: 0 0 0 1000px var(--e-global-color-plsuperficie2) inset; -webkit-text-fill-color: var(--e-global-color-pltexto); }
+
+/* Busca: o campo herda borda e cantos dos campos de formulário do Kit; aqui quem desenha a caixa é o widget */
+.elementor-search-form__input { border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }/* End custom CSS */

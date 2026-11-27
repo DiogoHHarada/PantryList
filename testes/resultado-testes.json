@@ -1,0 +1,122 @@
+[
+    [
+        "T01",
+        "Criar conta",
+        "Passou",
+        "usuário criado com papel assinante"
+    ],
+    [
+        "T02",
+        "Novo usuário vê as categorias padrão",
+        "Passou",
+        "3 categorias visíveis"
+    ],
+    [
+        "T03",
+        "Entrar com senha correta e recusar senha errada",
+        "Passou",
+        ""
+    ],
+    [
+        "T04",
+        "Cadastrar item e ler pelo dono",
+        "Passou",
+        ""
+    ],
+    [
+        "T05",
+        "Situação calculada: vencido, vencendo e em falta",
+        "Passou",
+        "vencido, vencendo, falta"
+    ],
+    [
+        "T06",
+        "Estoque baixo (quantidade ≤ mínimo)",
+        "Passou",
+        ""
+    ],
+    [
+        "T07",
+        "Outro usuário não acessa o item",
+        "Passou",
+        ""
+    ],
+    [
+        "T08",
+        "Lista soma o mesmo nome sem diferenciar acento",
+        "Passou",
+        "Açúcar + acucar = 3"
+    ],
+    [
+        "T09",
+        "Sugestões trazem itens vencidos, em falta e com estoque baixo",
+        "Passou",
+        "Leite integral, Café, Arroz"
+    ],
+    [
+        "T10",
+        "Enviar comprados ao estoque (procedimento + transação)",
+        "Passou",
+        "Café 1 → 3; Açúcar fica como sem cadastro"
+    ],
+    [
+        "T11",
+        "Histórico de quantidade registrado",
+        "Passou",
+        "2 registros"
+    ],
+    [
+        "T12",
+        "Painel: procedimento igual ao cálculo em PHP",
+        "Passou",
+        "{\"vencidos\":1,\"vencendo\":1,\"sem\":1,\"baixo\":0}"
+    ],
+    [
+        "T13",
+        "Transação desfeita (ROLLBACK) em caso de erro",
+        "Passou",
+        ""
+    ],
+    [
+        "T14",
+        "Limite de 200 itens na lista de compras",
+        "Passou",
+        "200 itens após 205 tentativas"
+    ],
+    [
+        "T15",
+        "Desligar avisos por e-mail (REST \/notificacoes)",
+        "Passou",
+        ""
+    ],
+    [
+        "T16",
+        "Assistente bloqueia após o limite diário",
+        "Passou",
+        "HTTP 429 sem chamar a API"
+    ],
+    [
+        "T17",
+        "REST recusa visitante sem login",
+        "Passou",
+        "HTTP 401"
+    ],
+    [
+        "T18",
+        "Foto do acervo escolhida pelo nome",
+        "Passou",
+        "leite.svg"
+    ],
+    [
+        "T19",
+        "Aviso diário agendado no WP-Cron",
+        "Passou",
+        "19\/11\/2026 08:00"
+    ],
+    [
+        "T20",
+        "Acesso por HTTP redirecionado para HTTPS",
+        "Passou",
+        ""
+    ]
+]

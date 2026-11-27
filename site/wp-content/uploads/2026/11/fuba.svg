@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" fill="#FBF1E6"/>
+  <ellipse cx="64" cy="110" rx="46" ry="6" fill="#3B2A1E" opacity=".1"/>
+  <path d="M19 72 C22 39.6 106 39.6 109 72 Z" fill="#F5C431"/>
+  <circle cx="88.6" cy="70.2" r="1.1" fill="#FFE07A"/>
+  <circle cx="71.3" cy="74.1" r="1.3" fill="#FFE07A"/>
+  <circle cx="86.7" cy="55.4" r="1.4" fill="#FFE07A"/>
+  <circle cx="98.5" cy="62.6" r="0.9" fill="#FFE07A"/>
+  <circle cx="77.7" cy="64.5" r="0.9" fill="#FFE07A"/>
+  <circle cx="50.2" cy="50.5" r="1.4" fill="#FFE07A"/>
+  <circle cx="59.4" cy="50.5" r="0.9" fill="#FFE07A"/>
+  <circle cx="97.8" cy="70.4" r="1.4" fill="#FFE07A"/>
+  <circle cx="100.3" cy="72.6" r="1.2" fill="#E7A915"/>
+  <circle cx="75.2" cy="54.6" r="1.1" fill="#FFE07A"/>
+  <circle cx="71.5" cy="50.4" r="1.4" fill="#E7A915"/>
+  <circle cx="31.8" cy="65.9" r="1" fill="#E7A915"/>
+  <circle cx="53.9" cy="54" r="1.2" fill="#E7A915"/>
+  <circle cx="76.4" cy="63.1" r="1.3" fill="#FFE07A"/>
+  <circle cx="53.5" cy="62.2" r="1" fill="#FFE07A"/>
+  <circle cx="84.7" cy="58.7" r="1.5" fill="#E7A915"/>
+  <circle cx="72.7" cy="71.5" r="1.1" fill="#FFE07A"/>
+  <circle cx="88.9" cy="62" r="1.1" fill="#FFE07A"/>
+  <circle cx="79.1" cy="60.2" r="1.3" fill="#E7A915"/>
+  <circle cx="43.1" cy="69.6" r="0.9" fill="#FFE07A"/>
+  <circle cx="49.7" cy="62" r="1.5" fill="#FFE07A"/>
+  <circle cx="73.4" cy="55.2" r="1.1" fill="#FFE07A"/>
+  <circle cx="63.3" cy="67.5" r="1.1" fill="#FFE07A"/>
+  <circle cx="49.2" cy="65.8" r="1.5" fill="#FFE07A"/>
+  <circle cx="80.3" cy="55.2" r="1.3" fill="#FFE07A"/>
+  <circle cx="83.3" cy="52.3" r="1.4" fill="#E7A915"/>
+  <circle cx="74.4" cy="74" r="0.9" fill="#E7A915"/>
+  <circle cx="79.3" cy="58" r="1.5" fill="#FFE07A"/>
+  <circle cx="38.2" cy="73.6" r="1.2" fill="#FFE07A"/>
+  <circle cx="89.7" cy="69.6" r="1.2" fill="#E7A915"/>
+  <circle cx="61.4" cy="50.7" r="1.1" fill="#E7A915"/>
+  <circle cx="79.2" cy="54.6" r="1" fill="#E7A915"/>
+  <circle cx="74.8" cy="50.6" r="0.9" fill="#FFE07A"/>
+  <circle cx="60.9" cy="72.3" r="1.2" fill="#E7A915"/>
+  <circle cx="73.8" cy="73" r="0.9" fill="#FFE07A"/>
+  <circle cx="98.2" cy="72.1" r="1.1" fill="#E7A915"/>
+  <circle cx="101.2" cy="72.5" r="1.1" fill="#FFE07A"/>
+  <circle cx="59.6" cy="55.5" r="1.3" fill="#E7A915"/>
+  <circle cx="91.8" cy="55.9" r="1.1" fill="#FFE07A"/>
+  <circle cx="94.1" cy="55.6" r="1.5" fill="#FFE07A"/>
+  <circle cx="59.3" cy="58" r="1.3" fill="#E7A915"/>
+  <circle cx="90.6" cy="65.2" r="1.2" fill="#E7A915"/>
+  <circle cx="84.1" cy="57.1" r="0.8" fill="#E7A915"/>
+  <circle cx="80.9" cy="57.3" r="0.9" fill="#E7A915"/>
+  <circle cx="55.6" cy="51.7" r="1.3" fill="#E7A915"/>
+  <clipPath id="b"><path d="M18 72 C41 81 87 81 110 72 C110 99 89.3 108 64 108 C38.7 108 18 99 18 72 Z"/></clipPath>
+  <path d="M18 72 C41 81 87 81 110 72 C110 99 89.3 108 64 108 C38.7 108 18 99 18 72 Z" fill="#3E7FC1"/>
+  <rect x="81.5" y="70" width="46" height="40" fill="#30679F" clip-path="url(#b)"/>
+  <path d="M30.9 82 C31.8 93.6 41 102 47.9 104" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+</svg>

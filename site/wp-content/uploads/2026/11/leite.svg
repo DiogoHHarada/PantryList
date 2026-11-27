@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" fill="#FBF1E6"/>
+  <ellipse cx="64" cy="110" rx="40" ry="6" fill="#3B2A1E" opacity=".1"/>
+  <!-- caixa de leite -->
+  <path d="M34 44 L46 26 H74 L86 44 V108 H34 Z" fill="#FFFFFF"/>
+  <path d="M74 26 L86 44 V108 H70 V44 Z" fill="#E4E9F0"/>
+  <path d="M34 44 H70 L74 26 H46 Z" fill="#F3F5F8"/>
+  <rect x="46" y="18" width="28" height="8" rx="1.5" fill="#DDE3EA"/>
+  <rect x="34" y="62" width="36" height="30" fill="#4A8FD9"/>
+  <rect x="70" y="62" width="16" height="30" fill="#3A76B8"/>
+  <path d="M42 84 c4-10 10-10 14-2 c3-6 7-5 9 0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <!-- copo -->
+  <path d="M82 66 H106 L102 108 H86 Z" fill="#FFFFFF"/>
+  <path d="M83.2 76 H104.8 L102 108 H86 Z" fill="#F4F6F9"/>
+  <path d="M82 66 H106 L105.2 74 H82.8 Z" fill="#E4E9F0" opacity=".6"/>
+  <rect x="86" y="80" width="3" height="22" rx="1.5" fill="#FFFFFF"/>
+</svg>

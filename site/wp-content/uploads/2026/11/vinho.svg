@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" fill="#FBF1E6"/>
+  <ellipse cx="64" cy="110" rx="42" ry="6" fill="#3B2A1E" opacity=".1"/>
+  <path d="M42 14 H54 V46 C54 52 64 54 64 64 V104 Q64 108 60 108 H36 Q32 108 32 104 V64 C32 54 42 52 42 46Z" fill="#2E4A2E"/>
+  <path d="M50 14 H54 V46 C54 52 64 54 64 64 V104 Q64 108 60 108 H54 Q56 106 56 102 V64 C56 54 50 52 50 46Z" fill="#1F361F"/>
+  <rect x="41" y="12" width="14" height="20" rx="2" fill="#8E1B2C"/>
+  <rect x="50" y="12" width="5" height="20" rx="1.5" fill="#6E1220"/>
+  <rect x="32" y="72" width="32" height="24" fill="#F5E6C8"/>
+  <rect x="56" y="72" width="8" height="24" fill="#E2CFAE"/>
+  <rect x="32" y="80" width="32" height="6" fill="#8E1B2C"/>
+  <rect x="56" y="80" width="8" height="6" fill="#6E1220"/>
+  <rect x="36" y="58" width="3.5" height="40" rx="1.8" fill="#FFFFFF" opacity=".25"/>
+  <path d="M72 46 H106 C106 70 100 80 89 80 C78 80 72 70 72 46Z" fill="#FFFFFF" opacity=".7"/>
+  <path d="M73 58 H105 C104 72 98 78 89 78 C80 78 74 72 73 58Z" fill="#8E1B2C"/>
+  <path d="M96 58 H105 C104 72 98 78 89 78 C95 74 97 66 96 58Z" fill="#6E1220"/>
+  <rect x="87.5" y="80" width="3" height="24" fill="#E4E9F0"/>
+  <ellipse cx="89" cy="106" rx="13" ry="3" fill="#E4E9F0"/>
+  <rect x="77" y="60" width="3" height="12" rx="1.5" fill="#FFFFFF" opacity=".4"/>
+</svg>

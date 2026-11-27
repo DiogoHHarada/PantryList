@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" fill="#FBF1E6"/>
+  <ellipse cx="64" cy="110" rx="46" ry="6" fill="#3B2A1E" opacity=".1"/>
+  <path d="M19 72 C22 39.6 106 39.6 109 72 Z" fill="#D9BF8C"/>
+  <ellipse cx="49.2" cy="52.1" rx="3.9" ry="2.1" transform="rotate(2 49.2 52.1)" fill="#F6EBD0"/>
+  <ellipse cx="71" cy="72.6" rx="3.3" ry="2.1" transform="rotate(-6 71 72.6)" fill="#E3CC9A"/>
+  <ellipse cx="29.6" cy="59.5" rx="4.2" ry="2.1" transform="rotate(-22 29.6 59.5)" fill="#EEDDB7"/>
+  <ellipse cx="70.5" cy="58.7" rx="4.4" ry="2" transform="rotate(28 70.5 58.7)" fill="#F6EBD0"/>
+  <ellipse cx="57.2" cy="62.6" rx="3.8" ry="2.4" transform="rotate(14 57.2 62.6)" fill="#EEDDB7"/>
+  <ellipse cx="70.9" cy="65.3" rx="3.5" ry="2.4" transform="rotate(-34 70.9 65.3)" fill="#EEDDB7"/>
+  <ellipse cx="74" cy="61.4" rx="3.7" ry="2.6" transform="rotate(-2 74 61.4)" fill="#CDAF78"/>
+  <ellipse cx="52.4" cy="54.7" rx="3.3" ry="2.6" transform="rotate(-33 52.4 54.7)" fill="#F6EBD0"/>
+  <ellipse cx="66.1" cy="71.6" rx="4" ry="2.2" transform="rotate(38 66.1 71.6)" fill="#EEDDB7"/>
+  <ellipse cx="65" cy="52.5" rx="3.5" ry="2.7" transform="rotate(-6 65 52.5)" fill="#EEDDB7"/>
+  <ellipse cx="86.2" cy="63.5" rx="4.2" ry="2.3" transform="rotate(15 86.2 63.5)" fill="#CDAF78"/>
+  <ellipse cx="70.7" cy="60.3" rx="4.2" ry="2.8" transform="rotate(-2 70.7 60.3)" fill="#EEDDB7"/>
+  <ellipse cx="27.1" cy="66.9" rx="3.9" ry="2.8" transform="rotate(25 27.1 66.9)" fill="#F6EBD0"/>
+  <ellipse cx="82.2" cy="72" rx="3.5" ry="2.8" transform="rotate(-11 82.2 72)" fill="#EEDDB7"/>
+  <ellipse cx="63.5" cy="53.9" rx="3.4" ry="2.6" transform="rotate(-8 63.5 53.9)" fill="#CDAF78"/>
+  <ellipse cx="28.8" cy="60.1" rx="3.8" ry="2.7" transform="rotate(25 28.8 60.1)" fill="#F6EBD0"/>
+  <ellipse cx="81.3" cy="74.6" rx="4" ry="2.3" transform="rotate(-21 81.3 74.6)" fill="#EEDDB7"/>
+  <ellipse cx="36.8" cy="54.3" rx="3.3" ry="2.4" transform="rotate(7 36.8 54.3)" fill="#F6EBD0"/>
+  <ellipse cx="45.7" cy="51.9" rx="3.7" ry="2.5" transform="rotate(-14 45.7 51.9)" fill="#E3CC9A"/>
+  <ellipse cx="80" cy="61.9" rx="3.9" ry="2.5" transform="rotate(-35 80 61.9)" fill="#CDAF78"/>
+  <ellipse cx="55.4" cy="58.6" rx="3.7" ry="2.3" transform="rotate(-24 55.4 58.6)" fill="#E3CC9A"/>
+  <ellipse cx="59" cy="51" rx="3.8" ry="2.1" transform="rotate(5 59 51)" fill="#EEDDB7"/>
+  <ellipse cx="101.7" cy="64.6" rx="3.1" ry="2.2" transform="rotate(-9 101.7 64.6)" fill="#F6EBD0"/>
+  <ellipse cx="102.3" cy="64.3" rx="3.7" ry="2.1" transform="rotate(0 102.3 64.3)" fill="#CDAF78"/>
+  <ellipse cx="62.4" cy="56.4" rx="3.2" ry="2.6" transform="rotate(19 62.4 56.4)" fill="#CDAF78"/>
+  <ellipse cx="23.9" cy="73.7" rx="3.7" ry="2.1" transform="rotate(3 23.9 73.7)" fill="#EEDDB7"/>
+  <ellipse cx="85.7" cy="56" rx="3.9" ry="2.1" transform="rotate(27 85.7 56)" fill="#F6EBD0"/>
+  <ellipse cx="40.7" cy="62.6" rx="3.7" ry="2.5" transform="rotate(9 40.7 62.6)" fill="#E3CC9A"/>
+  <ellipse cx="89.7" cy="70.1" rx="4" ry="2.2" transform="rotate(1 89.7 70.1)" fill="#F6EBD0"/>
+  <ellipse cx="83.4" cy="74.7" rx="4.1" ry="2.4" transform="rotate(-24 83.4 74.7)" fill="#F6EBD0"/>
+  <ellipse cx="59.6" cy="73.3" rx="4.4" ry="2.8" transform="rotate(-10 59.6 73.3)" fill="#E3CC9A"/>
+  <ellipse cx="30.6" cy="60.7" rx="3.5" ry="2.4" transform="rotate(38 30.6 60.7)" fill="#EEDDB7"/>
+  <ellipse cx="62.3" cy="65.6" rx="4.1" ry="2.1" transform="rotate(12 62.3 65.6)" fill="#CDAF78"/>
+  <ellipse cx="87.7" cy="68.3" rx="3.7" ry="2.1" transform="rotate(23 87.7 68.3)" fill="#F6EBD0"/>
+  <clipPath id="b"><path d="M18 72 C41 81 87 81 110 72 C110 99 89.3 108 64 108 C38.7 108 18 99 18 72 Z"/></clipPath>
+  <path d="M18 72 C41 81 87 81 110 72 C110 99 89.3 108 64 108 C38.7 108 18 99 18 72 Z" fill="#C98B55"/>
+  <rect x="81.5" y="70" width="46" height="40" fill="#A86E3E" clip-path="url(#b)"/>
+  <path d="M30.9 82 C31.8 93.6 41 102 47.9 104" fill="none" stroke="#E9B988" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+</svg>
